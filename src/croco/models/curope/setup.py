@@ -12,12 +12,13 @@ print(f"使用系统编译器: {host_compiler}")
 
 # 手动指定CUDA架构
 all_cuda_archs = [
-    '-gencode', 'arch=compute_50,code=sm_50',
-    '-gencode', 'arch=compute_60,code=sm_60', 
-    '-gencode', 'arch=compute_70,code=sm_70',
-    '-gencode', 'arch=compute_75,code=sm_75',
-    '-gencode', 'arch=compute_80,code=sm_80',
-    '-gencode', 'arch=compute_86,code=sm_86'
+    # '-gencode', 'arch=compute_50,code=sm_50',
+    # '-gencode', 'arch=compute_60,code=sm_60', 
+    # '-gencode', 'arch=compute_70,code=sm_70',
+    # '-gencode', 'arch=compute_75,code=sm_75',
+    # '-gencode', 'arch=compute_80,code=sm_80',
+    # '-gencode', 'arch=compute_86,code=sm_86'
+    "-gencode", "arch=compute_90,code=sm_90"
 ]
 
 nvcc_args = [
